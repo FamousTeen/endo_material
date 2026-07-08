@@ -1,0 +1,20 @@
+.nav-hover {
+    transition: color 0.3s ease;
+}
+
+.nav-link {
+    color: white !important;
+}
+
+.nav-hover:hover {
+    color: #6c757d !important; /* Bootstrap secondary color */
+}
+
+.dropdown-item:hover {
+    color: black !important;
+    background-color: transparent; /* Prevent Bootstrap's blue background */
+}
+
+.active {
+    color: yellow !important;
+}
